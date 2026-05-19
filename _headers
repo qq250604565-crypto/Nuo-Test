@@ -1,0 +1,14 @@
+/RoboVerse-World.mp4
+  Cache-Control: public, max-age=31536000, immutable
+
+/RoboVerse-Set.mp4
+  Cache-Control: public, max-age=31536000, immutable
+
+/RoboVerse-Team.mp4
+  Cache-Control: public, max-age=31536000, immutable
+
+/roboverse_motion_prototype.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
